@@ -1,0 +1,409 @@
+/* ============================================================
+   APLIKASI DATA PRIBADI — Premium Modern Minimalist Styles
+   ============================================================ */
+
+/* === ROOT VARIABLES === */
+:root {
+    --bg-main: #f4f6f9;
+    --card-bg: #ffffff;
+    
+    /* Peach theme for search card */
+    --peach-bg: #fdf2e9;
+    --peach-border: #f5d6be;
+    --peach-text: #6e492c;
+    
+    /* Premium Blue / Indigo for headers & buttons */
+    --blue-primary: #3f60b5;
+    --blue-hover: #324c94;
+    --blue-focus: rgba(63, 96, 181, 0.2);
+    
+    /* Table headers */
+    --table-header-bg: #5a7ecf;
+    --table-stripe: #f8fafc;
+    
+    /* Link colors */
+    --link-detail: #bb6b24;
+    --link-edit: #bb6b24;
+    --link-delete: #d32f2f;
+    --link-divider: #cbd5e1;
+    
+    /* Gray/Cancel theme */
+    --gray-btn: #94a3b8;
+    --gray-btn-hover: #64748b;
+    
+    /* Text styles */
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+}
+
+/* === BASE STYLES === */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+.max-width-container {
+    max-width: 1200px;
+}
+
+.max-width-form-container {
+    max-width: 720px;
+}
+
+/* === HEADER UTAMA === */
+.app-header {
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 16px;
+}
+
+.header-icon-wrapper {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.header-icon-wrapper i {
+    font-size: 1.6rem;
+    color: var(--blue-primary) !important;
+}
+
+.app-title {
+    font-weight: 700;
+    font-size: 1.75rem;
+    color: var(--text-main);
+    letter-spacing: -0.02em;
+}
+
+/* === SEARCH CARD (PEACH CONTAINER) === */
+.search-card {
+    background-color: var(--peach-bg) !important;
+    border: 1px solid var(--peach-border) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+.search-label {
+    font-weight: 600;
+    color: var(--peach-text);
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+
+.search-input {
+    border-radius: 4px !important;
+    border: 1px solid #cbd5e1 !important;
+    padding: 8px 12px !important;
+    background-color: #ffffff !important;
+}
+
+.search-input:focus {
+    border-color: var(--blue-primary) !important;
+    box-shadow: 0 0 0 3px var(--blue-focus) !important;
+}
+
+/* === BUTTONS === */
+.btn-search,
+.btn-add,
+.btn-submit {
+    background-color: var(--blue-primary) !important;
+    border: 1px solid var(--blue-primary) !important;
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    border-radius: 6px !important;
+    padding: 8px 24px !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.btn-search:hover,
+.btn-add:hover,
+.btn-submit:hover {
+    background-color: var(--blue-hover) !important;
+    border-color: var(--blue-hover) !important;
+}
+
+.btn-cancel {
+    background-color: var(--gray-btn) !important;
+    border: 1px solid var(--gray-btn) !important;
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    border-radius: 6px !important;
+    padding: 8px 24px !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-cancel:hover {
+    background-color: var(--gray-btn-hover) !important;
+    border-color: var(--gray-btn-hover) !important;
+    color: #ffffff !important;
+}
+
+/* === TABLE === */
+.table-card {
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02) !important;
+}
+
+.custom-table {
+    font-size: 0.9rem;
+}
+
+.custom-table thead th {
+    background-color: var(--table-header-bg) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 12px 16px;
+    border-bottom: none;
+    white-space: nowrap;
+}
+
+.custom-table tbody td {
+    padding: 12px 16px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.custom-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.custom-table tbody tr:hover {
+    background-color: rgba(90, 126, 207, 0.05) !important;
+}
+
+.custom-table.table-striped > tbody > tr:nth-of-type(odd) > td {
+    background-color: var(--table-stripe);
+}
+
+.badge-umur {
+    background-color: #f1f5f9;
+    color: var(--text-main);
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    border: 1px solid #e2e8f0;
+}
+
+/* === ACTION LINKS === */
+.action-links {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.link-detail {
+    color: var(--link-detail);
+    text-decoration: none;
+}
+
+.link-detail:hover {
+    text-decoration: underline;
+}
+
+.link-edit {
+    color: var(--link-edit);
+    text-decoration: none;
+}
+
+.link-edit:hover {
+    text-decoration: underline;
+}
+
+.btn-link-delete {
+    background: none;
+    border: none;
+    color: var(--link-delete);
+    padding: 0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-link-delete:hover {
+    text-decoration: underline;
+}
+
+.action-links .divider {
+    color: var(--link-divider);
+    user-select: none;
+}
+
+/* === FORM CARD === */
+.form-card {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02) !important;
+}
+
+.form-mode-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-main);
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 12px;
+}
+
+.custom-form-label {
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.custom-form-input,
+.custom-form-textarea,
+.custom-form-select {
+    border-radius: 6px !important;
+    border: 1.5px solid #cbd5e1 !important;
+    padding: 10px 14px !important;
+    font-size: 0.92rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.custom-form-input:focus,
+.custom-form-textarea:focus,
+.custom-form-select:focus {
+    border-color: var(--blue-primary) !important;
+    box-shadow: 0 0 0 3px var(--blue-focus) !important;
+    outline: none;
+}
+
+.custom-form-input:read-only,
+.custom-form-textarea:read-only {
+    background-color: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+    color: var(--text-muted) !important;
+    cursor: default;
+}
+
+.custom-form-select:disabled {
+    background-color: #f8fafc !important;
+    color: var(--text-muted) !important;
+}
+
+/* Radio button styles */
+.custom-radio-btn .form-check-input {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #cbd5e1;
+    cursor: pointer;
+}
+
+.custom-radio-btn .form-check-input:checked {
+    background-color: var(--blue-primary);
+    border-color: var(--blue-primary);
+}
+
+.custom-radio-btn .form-check-label {
+    font-size: 0.92rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* === ALERTS === */
+.premium-alert {
+    border-radius: 8px !important;
+    border: none !important;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* === DELETE CONFIRMATION MODAL === */
+.custom-modal-content {
+    border-radius: 12px !important;
+    border: 1.5px solid #cbd5e1 !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
+
+.btn-modal-ok {
+    background-color: var(--blue-primary) !important;
+    border: 1px solid var(--blue-primary) !important;
+    color: #ffffff !important;
+    border-radius: 4px !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    padding: 6px 20px !important;
+}
+
+.btn-modal-ok:hover {
+    background-color: var(--blue-hover) !important;
+}
+
+.btn-modal-cancel {
+    background-color: var(--gray-btn) !important;
+    border: 1px solid var(--gray-btn) !important;
+    color: #ffffff !important;
+    border-radius: 4px !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    padding: 6px 20px !important;
+}
+
+.btn-modal-cancel:hover {
+    background-color: var(--gray-btn-hover) !important;
+}
+
+/* === EMPTY STATE === */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.fade-in-delay {
+    animation: fadeIn 0.4s ease 0.1s forwards;
+    opacity: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
